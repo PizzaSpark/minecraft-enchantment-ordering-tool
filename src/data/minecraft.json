@@ -1,7 +1,7 @@
 {
-  "version": "26.4",
-  "syncedAt": "2026-12-15",
-  "source": "https://github.com/misode/mcmeta/tree/26.4-summary",
+  "version": "26.4.1",
+  "syncedAt": "2026-12-21",
+  "source": "https://github.com/misode/mcmeta/tree/26.4.1-summary",
   "enchantments": [
     {
       "id": "aqua_affinity",
